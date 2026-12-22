@@ -1,0 +1,14 @@
+
+streamlit
+pandas
+numpy
+scikit-learn
+mlflow
+xgboost
+lightgbm
+joblib
+matplotlib
+
+Why is this important?
+Anyone downloading your project can install its dependencies with one command:
+pip install -r requirements.txt
